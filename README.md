@@ -1,2 +1,2 @@
-# myy-flask-app
+# my-flask-app
 Flask app with CI/CD pipeline
